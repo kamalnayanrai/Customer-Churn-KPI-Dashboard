@@ -1,0 +1,301 @@
+customer_id,tenure_months,monthly_charges,total_charges,contract_type,payment_method,churn
+C0001,68,72.27,4914.36,One year,Credit card,Yes
+C0002,45,58.11,2614.95,Month-to-month,Electronic check,No
+C0003,49,65.47,3208.03,One year,Credit card,Yes
+C0004,65,60.8,3952.0,Month-to-month,Electronic check,Yes
+C0005,42,72.16,3030.72,Month-to-month,Credit card,No
+C0006,56,64.49,3611.44,One year,Electronic check,No
+C0007,60,66.0,3960.0,Month-to-month,Bank transfer,No
+C0008,16,44.43,710.88,Month-to-month,Mailed check,No
+C0009,4,55.86,223.44,Two year,Electronic check,Yes
+C0010,21,105.08,2206.68,Month-to-month,Mailed check,Yes
+C0011,20,58.58,1171.6,Two year,Mailed check,No
+C0012,63,50.92,3207.96,One year,Bank transfer,No
+C0013,66,78.75,5197.5,Month-to-month,Bank transfer,No
+C0014,0,100.15,0.0,One year,Mailed check,No
+C0015,36,42.92,1545.12,Month-to-month,Mailed check,No
+C0016,59,67.83,4001.97,Month-to-month,Electronic check,No
+C0017,9,59.36,534.24,Two year,Mailed check,No
+C0018,58,36.78,2133.24,One year,Mailed check,Yes
+C0019,8,86.7,693.6,One year,Credit card,Yes
+C0020,34,71.53,2432.02,One year,Credit card,Yes
+C0021,59,73.43,4332.37,One year,Credit card,No
+C0022,22,56.95,1252.9,One year,Mailed check,No
+C0023,24,81.1,1946.4,Month-to-month,Electronic check,No
+C0024,20,61.21,1224.2,Month-to-month,Mailed check,No
+C0025,52,69.14,3595.28,Month-to-month,Mailed check,No
+C0026,18,49.83,896.94,Month-to-month,Credit card,Yes
+C0027,72,47.68,3432.96,Month-to-month,Credit card,No
+C0028,32,98.71,3158.72,Two year,Mailed check,No
+C0029,34,61.86,2103.24,Month-to-month,Electronic check,Yes
+C0030,36,77.83,2801.88,Month-to-month,Credit card,Yes
+C0031,42,71.32,2995.44,Month-to-month,Bank transfer,No
+C0032,40,63.18,2527.2,One year,Credit card,No
+C0033,37,61.84,2288.08,Two year,Mailed check,Yes
+C0034,72,84.6,6091.2,Two year,Mailed check,No
+C0035,58,65.96,3825.68,Month-to-month,Electronic check,No
+C0036,57,68.97,3931.29,Month-to-month,Bank transfer,No
+C0037,51,72.44,3694.44,Two year,Mailed check,No
+C0038,45,95.53,4298.85,Month-to-month,Mailed check,No
+C0039,24,85.61,2054.64,One year,Mailed check,Yes
+C0040,72,79.65,5734.8,Month-to-month,Electronic check,Yes
+C0041,34,60.73,2064.82,Two year,Credit card,No
+C0042,15,44.36,665.4,Month-to-month,Mailed check,No
+C0043,61,90.99,5550.39,Month-to-month,Mailed check,No
+C0044,11,91.33,1004.63,Month-to-month,Bank transfer,No
+C0045,62,69.19,4289.78,Month-to-month,Credit card,No
+C0046,44,82.84,3644.96,Two year,Credit card,No
+C0047,8,87.63,701.04,Two year,Bank transfer,No
+C0048,3,88.62,265.86,Month-to-month,Electronic check,Yes
+C0049,32,90.43,2893.76,One year,Mailed check,No
+C0050,2,62.89,125.78,Month-to-month,Bank transfer,Yes
+C0051,10,102.3,1023.0,Month-to-month,Credit card,Yes
+C0052,37,47.07,1741.59,Month-to-month,Mailed check,No
+C0053,70,89.23,6246.1,Month-to-month,Credit card,No
+C0054,34,81.88,2783.92,Month-to-month,Electronic check,Yes
+C0055,59,89.47,5278.73,One year,Mailed check,No
+C0056,66,109.58,7232.28,One year,Credit card,No
+C0057,60,101.69,6101.4,Month-to-month,Electronic check,Yes
+C0058,45,49.1,2209.5,One year,Bank transfer,No
+C0059,32,38.23,1223.36,Two year,Electronic check,Yes
+C0060,37,88.34,3268.58,Month-to-month,Electronic check,No
+C0061,19,51.7,982.3,Month-to-month,Electronic check,Yes
+C0062,36,71.75,2583.0,One year,Credit card,No
+C0063,27,88.79,2397.33,Month-to-month,Credit card,Yes
+C0064,18,39.12,704.16,One year,Electronic check,No
+C0065,72,29.8,2145.6,Month-to-month,Bank transfer,No
+C0066,0,77.19,0.0,One year,Electronic check,No
+C0067,7,72.89,510.23,Month-to-month,Credit card,No
+C0068,14,67.08,939.12,Month-to-month,Mailed check,Yes
+C0069,70,72.77,5093.9,Month-to-month,Electronic check,No
+C0070,50,54.79,2739.5,One year,Credit card,No
+C0071,64,41.73,2670.72,Month-to-month,Credit card,No
+C0072,14,68.67,961.38,Two year,Electronic check,No
+C0073,52,52.57,2733.64,Month-to-month,Mailed check,No
+C0074,26,39.13,1017.38,Month-to-month,Credit card,No
+C0075,35,82.11,2873.85,Month-to-month,Mailed check,Yes
+C0076,0,70.77,0.0,Month-to-month,Bank transfer,Yes
+C0077,45,80.13,3605.85,Month-to-month,Credit card,No
+C0078,60,52.21,3132.6,One year,Electronic check,Yes
+C0079,48,58.84,2824.32,One year,Mailed check,No
+C0080,11,52.02,572.22,Month-to-month,Bank transfer,No
+C0081,38,54.27,2062.26,Month-to-month,Credit card,No
+C0082,19,75.91,1442.29,Month-to-month,Mailed check,Yes
+C0083,70,56.34,3943.8,One year,Credit card,No
+C0084,64,79.12,5063.68,Month-to-month,Bank transfer,No
+C0085,13,78.8,1024.4,Two year,Mailed check,No
+C0086,37,112.5,4162.5,One year,Bank transfer,Yes
+C0087,68,44.14,3001.52,One year,Credit card,No
+C0088,61,89.76,5475.36,One year,Bank transfer,No
+C0089,51,70.21,3580.71,One year,Bank transfer,No
+C0090,46,71.72,3299.12,Month-to-month,Credit card,No
+C0091,3,43.0,129.0,Month-to-month,Bank transfer,No
+C0092,54,62.8,3391.2,Month-to-month,Electronic check,Yes
+C0093,34,86.86,2953.24,Month-to-month,Credit card,No
+C0094,6,70.35,422.1,Month-to-month,Credit card,Yes
+C0095,17,73.62,1251.54,Month-to-month,Mailed check,No
+C0096,39,66.19,2581.41,One year,Mailed check,No
+C0097,53,95.09,5039.77,Month-to-month,Bank transfer,No
+C0098,37,71.57,2648.09,Month-to-month,Credit card,No
+C0099,44,27.99,1231.56,Month-to-month,Bank transfer,No
+C0100,63,58.16,3664.08,Month-to-month,Credit card,No
+C0101,50,32.62,1631.0,Two year,Electronic check,No
+C0102,26,15.0,390.0,Month-to-month,Credit card,Yes
+C0103,46,61.4,2824.4,Month-to-month,Mailed check,Yes
+C0104,43,98.67,4242.81,Month-to-month,Mailed check,No
+C0105,7,72.94,510.58,Month-to-month,Electronic check,No
+C0106,4,48.55,194.2,Month-to-month,Mailed check,Yes
+C0107,48,53.19,2553.12,Month-to-month,Mailed check,Yes
+C0108,28,94.61,2649.08,Month-to-month,Credit card,Yes
+C0109,43,75.15,3231.45,Month-to-month,Mailed check,Yes
+C0110,23,72.96,1678.08,One year,Credit card,Yes
+C0111,16,70.93,1134.88,Month-to-month,Bank transfer,No
+C0112,10,72.77,727.7,One year,Mailed check,No
+C0113,27,88.11,2378.97,Month-to-month,Mailed check,Yes
+C0114,59,83.05,4899.95,Month-to-month,Credit card,Yes
+C0115,29,76.31,2212.99,Two year,Bank transfer,No
+C0116,27,51.14,1380.78,Month-to-month,Mailed check,Yes
+C0117,42,82.22,3453.24,Two year,Bank transfer,No
+C0118,71,58.32,4140.72,Two year,Mailed check,No
+C0119,28,93.88,2628.64,One year,Electronic check,No
+C0120,43,46.58,2002.94,Month-to-month,Credit card,No
+C0121,32,69.25,2216.0,One year,Electronic check,No
+C0122,44,71.85,3161.4,One year,Mailed check,No
+C0123,32,45.51,1456.32,One year,Mailed check,No
+C0124,46,106.44,4896.24,Month-to-month,Mailed check,Yes
+C0125,39,101.21,3947.19,Two year,Electronic check,No
+C0126,49,62.73,3073.77,Two year,Mailed check,No
+C0127,69,87.43,6032.67,Month-to-month,Electronic check,No
+C0128,11,79.57,875.27,Month-to-month,Mailed check,Yes
+C0129,40,19.73,789.2,Month-to-month,Bank transfer,Yes
+C0130,32,77.01,2464.32,Two year,Electronic check,No
+C0131,26,70.77,1840.02,Two year,Electronic check,Yes
+C0132,17,73.66,1252.22,Two year,Electronic check,Yes
+C0133,3,50.46,151.38,One year,Credit card,No
+C0134,29,66.61,1931.69,One year,Credit card,Yes
+C0135,60,68.43,4105.8,One year,Electronic check,No
+C0136,7,95.76,670.32,One year,Bank transfer,Yes
+C0137,29,78.69,2282.01,Two year,Mailed check,Yes
+C0138,70,71.89,5032.3,One year,Bank transfer,No
+C0139,69,102.58,7078.02,Month-to-month,Mailed check,No
+C0140,15,60.9,913.5,Month-to-month,Credit card,Yes
+C0141,0,64.21,0.0,Month-to-month,Bank transfer,Yes
+C0142,49,35.66,1747.34,One year,Electronic check,No
+C0143,1,103.38,103.38,One year,Bank transfer,No
+C0144,21,91.29,1917.09,Month-to-month,Electronic check,Yes
+C0145,36,90.34,3252.24,Two year,Bank transfer,Yes
+C0146,63,85.38,5378.94,One year,Mailed check,No
+C0147,6,74.2,445.2,Month-to-month,Mailed check,No
+C0148,48,76.31,3662.88,Month-to-month,Mailed check,No
+C0149,38,66.96,2544.48,Month-to-month,Bank transfer,No
+C0150,9,67.93,611.37,Month-to-month,Credit card,Yes
+C0151,61,73.09,4458.49,Month-to-month,Bank transfer,No
+C0152,61,102.24,6236.64,Month-to-month,Mailed check,Yes
+C0153,35,83.11,2908.85,Two year,Mailed check,No
+C0154,68,70.83,4816.44,Month-to-month,Mailed check,No
+C0155,44,60.41,2658.04,Two year,Mailed check,No
+C0156,65,59.3,3854.5,One year,Bank transfer,No
+C0157,70,104.05,7283.5,Two year,Credit card,No
+C0158,41,82.13,3367.33,Month-to-month,Electronic check,No
+C0159,20,73.35,1467.0,Month-to-month,Mailed check,Yes
+C0160,10,65.08,650.8,One year,Electronic check,No
+C0161,41,49.82,2042.62,Month-to-month,Credit card,No
+C0162,14,70.66,989.24,Month-to-month,Bank transfer,Yes
+C0163,54,89.47,4831.38,One year,Electronic check,No
+C0164,67,64.15,4298.05,One year,Credit card,No
+C0165,17,67.46,1146.82,Month-to-month,Mailed check,No
+C0166,40,67.58,2703.2,Month-to-month,Mailed check,No
+C0167,3,74.19,222.57,Two year,Mailed check,No
+C0168,13,40.14,521.82,Month-to-month,Bank transfer,No
+C0169,27,67.29,1816.83,One year,Bank transfer,No
+C0170,64,54.91,3514.24,Month-to-month,Electronic check,No
+C0171,70,89.69,6278.3,Two year,Bank transfer,No
+C0172,46,56.59,2603.14,Month-to-month,Mailed check,No
+C0173,42,83.54,3508.68,Month-to-month,Credit card,No
+C0174,41,102.49,4202.09,Month-to-month,Bank transfer,No
+C0175,4,65.73,262.92,One year,Credit card,No
+C0176,27,59.97,1619.19,Two year,Mailed check,Yes
+C0177,71,75.83,5383.93,Month-to-month,Bank transfer,No
+C0178,29,71.96,2086.84,Month-to-month,Mailed check,No
+C0179,15,52.13,781.95,One year,Credit card,Yes
+C0180,17,81.22,1380.74,One year,Bank transfer,No
+C0181,52,112.31,5840.12,Month-to-month,Credit card,Yes
+C0182,2,66.84,133.68,One year,Bank transfer,No
+C0183,70,67.94,4755.8,Month-to-month,Credit card,No
+C0184,63,51.1,3219.3,Two year,Electronic check,No
+C0185,41,78.38,3213.58,Month-to-month,Electronic check,Yes
+C0186,34,47.06,1600.04,One year,Bank transfer,No
+C0187,55,49.86,2742.3,One year,Electronic check,No
+C0188,39,97.59,3806.01,One year,Electronic check,No
+C0189,34,53.89,1832.26,Month-to-month,Bank transfer,No
+C0190,23,93.63,2153.49,One year,Credit card,No
+C0191,32,102.49,3279.68,One year,Mailed check,Yes
+C0192,54,77.19,4168.26,Month-to-month,Electronic check,No
+C0193,4,83.07,332.28,Month-to-month,Bank transfer,No
+C0194,1,111.05,111.05,Two year,Mailed check,Yes
+C0195,52,68.07,3539.64,One year,Credit card,No
+C0196,27,60.14,1623.78,Month-to-month,Electronic check,No
+C0197,58,44.94,2606.52,One year,Electronic check,No
+C0198,2,72.83,145.66,Month-to-month,Credit card,No
+C0199,66,101.58,6704.28,Month-to-month,Bank transfer,Yes
+C0200,8,91.19,729.52,Two year,Mailed check,No
+C0201,30,53.16,1594.8,Month-to-month,Mailed check,Yes
+C0202,70,54.89,3842.3,Month-to-month,Bank transfer,Yes
+C0203,7,61.92,433.44,Month-to-month,Electronic check,No
+C0204,48,77.85,3736.8,Month-to-month,Credit card,No
+C0205,53,67.89,3598.17,Month-to-month,Mailed check,Yes
+C0206,31,76.29,2364.99,Month-to-month,Credit card,No
+C0207,5,77.93,389.65,Month-to-month,Credit card,Yes
+C0208,38,66.02,2508.76,Month-to-month,Electronic check,No
+C0209,31,71.2,2207.2,Month-to-month,Credit card,No
+C0210,63,76.13,4796.19,Month-to-month,Bank transfer,No
+C0211,49,70.32,3445.68,One year,Credit card,Yes
+C0212,25,82.07,2051.75,Two year,Bank transfer,No
+C0213,4,109.42,437.68,Month-to-month,Mailed check,No
+C0214,43,83.84,3605.12,One year,Bank transfer,No
+C0215,20,73.12,1462.4,Month-to-month,Mailed check,No
+C0216,49,38.28,1875.72,Month-to-month,Mailed check,Yes
+C0217,63,79.76,5024.88,Month-to-month,Bank transfer,No
+C0218,25,33.07,826.75,Two year,Mailed check,No
+C0219,65,43.82,2848.3,Month-to-month,Credit card,No
+C0220,37,89.09,3296.33,Two year,Electronic check,No
+C0221,38,86.12,3272.56,Month-to-month,Mailed check,No
+C0222,55,69.0,3795.0,One year,Electronic check,Yes
+C0223,57,37.8,2154.6,Two year,Bank transfer,No
+C0224,66,64.57,4261.62,Two year,Bank transfer,No
+C0225,72,58.43,4206.96,Month-to-month,Electronic check,No
+C0226,11,84.74,932.14,Month-to-month,Electronic check,Yes
+C0227,30,117.15,3514.5,Month-to-month,Bank transfer,Yes
+C0228,68,76.34,5191.12,One year,Electronic check,No
+C0229,22,56.41,1241.02,Month-to-month,Credit card,No
+C0230,0,48.59,0.0,Month-to-month,Mailed check,Yes
+C0231,42,70.88,2976.96,Two year,Bank transfer,No
+C0232,54,68.46,3696.84,Month-to-month,Electronic check,No
+C0233,54,48.97,2644.38,Month-to-month,Bank transfer,No
+C0234,59,74.33,4385.47,Two year,Electronic check,No
+C0235,47,48.98,2302.06,Month-to-month,Electronic check,No
+C0236,9,94.24,848.16,Month-to-month,Credit card,No
+C0237,61,93.25,5688.25,Month-to-month,Credit card,No
+C0238,30,93.7,2811.0,Month-to-month,Mailed check,Yes
+C0239,61,62.52,3813.72,Month-to-month,Credit card,Yes
+C0240,59,82.29,4855.11,One year,Electronic check,No
+C0241,70,69.36,4855.2,Two year,Bank transfer,No
+C0242,1,64.22,64.22,One year,Bank transfer,No
+C0243,63,65.22,4108.86,One year,Credit card,Yes
+C0244,45,46.01,2070.45,Month-to-month,Electronic check,No
+C0245,35,43.12,1509.2,One year,Bank transfer,No
+C0246,57,87.89,5009.73,One year,Electronic check,No
+C0247,69,68.18,4704.42,One year,Mailed check,No
+C0248,37,76.33,2824.21,Two year,Credit card,No
+C0249,6,92.03,552.18,One year,Bank transfer,Yes
+C0250,52,37.34,1941.68,Month-to-month,Credit card,No
+C0251,16,56.32,901.12,One year,Electronic check,No
+C0252,16,75.51,1208.16,Month-to-month,Bank transfer,No
+C0253,14,79.84,1117.76,Month-to-month,Credit card,No
+C0254,14,64.46,902.44,One year,Electronic check,No
+C0255,66,92.58,6110.28,Two year,Credit card,No
+C0256,26,76.21,1981.46,Month-to-month,Mailed check,No
+C0257,7,47.73,334.11,Month-to-month,Mailed check,No
+C0258,13,53.38,693.94,One year,Electronic check,No
+C0259,28,88.11,2467.08,Month-to-month,Credit card,Yes
+C0260,25,81.28,2032.0,Month-to-month,Electronic check,No
+C0261,22,34.02,748.44,Month-to-month,Credit card,Yes
+C0262,69,98.95,6827.55,Month-to-month,Electronic check,No
+C0263,63,83.96,5289.48,One year,Electronic check,No
+C0264,41,98.87,4053.67,One year,Electronic check,No
+C0265,72,64.33,4631.76,Month-to-month,Bank transfer,Yes
+C0266,24,66.09,1586.16,Two year,Bank transfer,No
+C0267,10,49.47,494.7,Two year,Electronic check,Yes
+C0268,19,122.74,2332.06,Month-to-month,Electronic check,No
+C0269,6,68.49,410.94,Month-to-month,Mailed check,No
+C0270,69,103.75,7158.75,Month-to-month,Electronic check,No
+C0271,15,59.05,885.75,Two year,Bank transfer,Yes
+C0272,32,75.28,2408.96,Two year,Credit card,No
+C0273,14,38.57,539.98,Month-to-month,Mailed check,No
+C0274,71,64.34,4568.14,Month-to-month,Mailed check,Yes
+C0275,11,91.68,1008.48,Month-to-month,Bank transfer,Yes
+C0276,37,46.97,1737.89,Month-to-month,Mailed check,Yes
+C0277,69,93.44,6447.36,Two year,Electronic check,No
+C0278,38,78.74,2992.12,Month-to-month,Electronic check,No
+C0279,65,51.12,3322.8,Month-to-month,Bank transfer,No
+C0280,65,61.97,4028.05,Month-to-month,Credit card,No
+C0281,56,62.82,3517.92,Month-to-month,Bank transfer,Yes
+C0282,54,71.01,3834.54,One year,Bank transfer,No
+C0283,42,61.28,2573.76,Month-to-month,Electronic check,No
+C0284,42,55.45,2328.9,Month-to-month,Bank transfer,No
+C0285,60,65.91,3954.6,Month-to-month,Bank transfer,Yes
+C0286,31,51.46,1595.26,Two year,Bank transfer,No
+C0287,69,46.21,3188.49,One year,Electronic check,No
+C0288,64,71.04,4546.56,Month-to-month,Electronic check,No
+C0289,27,89.66,2420.82,Two year,Credit card,Yes
+C0290,30,41.41,1242.3,Month-to-month,Mailed check,No
+C0291,52,72.07,3747.64,One year,Electronic check,No
+C0292,67,59.0,3953.0,Month-to-month,Bank transfer,No
+C0293,7,52.46,367.22,Two year,Bank transfer,Yes
+C0294,5,89.07,445.35,Month-to-month,Credit card,Yes
+C0295,18,61.64,1109.52,Month-to-month,Bank transfer,Yes
+C0296,31,101.97,3161.07,One year,Credit card,No
+C0297,11,56.4,620.4,Month-to-month,Credit card,Yes
+C0298,37,79.73,2950.01,Month-to-month,Bank transfer,No
+C0299,39,67.45,2630.55,Month-to-month,Bank transfer,No
+C0300,69,56.92,3927.48,Month-to-month,Bank transfer,No
